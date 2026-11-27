@@ -46,7 +46,11 @@ I build production APIs with FastAPI, Docker, and PostgreSQL — **TDD-driven**,
   <img alt="Contribution Stats" src="https://github-contribution-stats.vercel.app/api?username=MrErov&theme=tokyonight" />
 </p>
 <p align="center">
-  <img alt="Contribution Activity" src="https://ghstats.dev/api/sparkline?username=MrErov&theme=tokyonight" />
+  <img alt="Contribution Streak" width="430" src="https://streak-stats.demolab.com?user=MrErov&theme=tokyonight&hide_border=true" />
+  <img alt="GitHub Stats" width="410" src="https://github-readme-stats.vercel.app/api?username=MrErov&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+</p>
+<p align="center">
+  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=MrErov&theme=tokyonight&langs_count=8&layout=compact" />
 </p>
 
 ---
