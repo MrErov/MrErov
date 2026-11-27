@@ -36,7 +36,7 @@ I build production APIs with FastAPI, Docker, and PostgreSQL — **TDD-driven**,
 ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/-LangSmith-1C3C3C?style=for-the-badge)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ---
 
@@ -58,6 +58,7 @@ I build production APIs with FastAPI, Docker, and PostgreSQL — **TDD-driven**,
 | [**contafis-odoo**](https://github.com/MrErov/contafis-odoo) | ![Odoo 19.0](https://img.shields.io/badge/Odoo_19.0-714B67?style=flat-square&logo=odoo&logoColor=white) Fiscal compliance module for Venezuela — SENIAT calendar, multi-company, integrated email/WhatsApp alert bot. **337 automated tests**, Docker-deployed. |
 | [**contafis-assistant**](https://github.com/MrErov/contafis-assistant) | ![AI / RAG](https://img.shields.io/badge/AI-RAG-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) Intelligent fiscal assistant — natural-language queries over obligations, deadlines, and regulations via LangGraph + vector RAG. **680 automated tests**. |
 | [**keel-nav**](https://github.com/MrErov/keel-nav) | ![Methodology](https://img.shields.io/badge/Methodology-SDD_TDD_ODD-714B67?style=flat-square&logo=markdown&logoColor=white) Harness-agnostic methodology for disciplined human-navigated AI engineering — pure-Markdown meta-skills, blind audits, and token budgets. **Battle-tested** on a real Odoo + LangGraph codebase. MIT. |
+| [**poseidon-agent**](https://github.com/MrErov/poseidon-agent) | ![AI Agent](https://img.shields.io/badge/AI_Agent-Local-first-1C3C3C?style=flat-square&logo=nvidia&logoColor=white) Guided autonomous runtime for Keel Nav — local-first agent with 3-layer cognitive memory, deterministic gatekeeper, and a Textual TUI. **213 passing tests**, MIT, v4.1.2. |
 
 ---
 
