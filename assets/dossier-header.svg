@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+  <defs>
+    <linearGradient id="paperGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2ebdc"/>
+      <stop offset="100%" stop-color="#eae1cd"/>
+    </linearGradient>
+    <pattern id="grain" x="0" y="0" width="180" height="180" patternUnits="userSpaceOnUse">
+      <image href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E" width="180" height="180" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <!-- Paper sheet -->
+  <rect x="20" y="20" width="1240" height="300" rx="2" fill="url(#paperGrad)" filter="drop-shadow(0 10px 18px rgba(0,0,0,0.28)) drop-shadow(0 34px 70px -14px rgba(0,0,0,0.6))"/>
+  <rect x="20" y="20" width="1240" height="300" rx="2" fill="url(#grain)" pointer-events="none"/>
+  <!-- Top rule -->
+  <line x1="60" y1="60" x2="1220" y2="60" stroke="#1c1b18" stroke-width="3"/>
+  <!-- Name -->
+  <text x="60" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" fill="#1c1b18" letter-spacing="-1.96">Eurick Ospino</text>
+  <!-- Role line -->
+  <text x="60" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" fill="#1c1b18">Backend &amp; AI Engineer</text>
+  <text x="280" y="174" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#655c4b" letter-spacing="0.77" text-transform="uppercase">Python · Odoo · LLM systems</text>
+  <!-- Lede -->
+  <text x="60" y="208" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#4a4337" width="580">I build fiscal, backend and AI systems in Python, and I keep the receipts: test counts, CI runs and releases are on this page.</text>
+  <!-- Location -->
+  <text x="60" y="236" font-family="'Courier New', monospace" font-size="11" font-weight="700" fill="#655c4b" letter-spacing="0.66" text-transform="uppercase">Remote · Venezuela</text>
+  <!-- Stamp -->
+  <g transform="translate(1060, 70) rotate(-6)">
+    <rect x="0" y="0" width="190" height="88" rx="2" fill="none" stroke="#8b2817" stroke-width="2" opacity="0.93"/>
+    <rect x="2" y="2" width="186" height="84" rx="2" fill="none" stroke="#8b2817" stroke-width="1" opacity="0.93"/>
+    <text x="95" y="34" text-anchor="middle" font-family="'Courier New', monospace" font-size="17" font-weight="700" fill="#8b2817" letter-spacing="1.53" text-transform="uppercase">Open to remote</text>
+    <text x="95" y="58" text-anchor="middle" font-family="'Courier New', monospace" font-size="10" font-weight="700" fill="#8b2817" letter-spacing="1.3" text-transform="uppercase">Backend · AI · DevOps</text>
+  </g>
+  <!-- Bottom rule -->
+  <line x1="60" y1="290" x2="1220" y2="290" stroke="#1c1b18" stroke-width="2"/>
+</svg>

@@ -1,71 +1,53 @@
-<div align="center">
-
-# Hi, I'm Eurick Ospino 👋
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Backend+%26+AI+Engineer;Python+%C2%B7+Odoo+%C2%B7+LangChain+%C2%B7+TDD;FastAPI+%C2%B7+Docker+%C2%B7+PostgreSQL;Open+to+remote+opportunities" />
-</p>
-
-Backend engineer specializing in **Python**, **Odoo** ERP, and **LangChain/LangGraph** AI systems.
-I build production APIs with FastAPI, Docker, and PostgreSQL — **TDD-driven**, tested, and containerized.
-
-**Focus:** AI Agents, RAG, MLOps, DevOps.
-
-![Profile views](https://komarev.com/ghpvc/?username=MrErov&color=blue)
+![Eurick Ospino — Audit Dossier](assets/dossier-header.svg)
 
 ---
 
-### Quick Links
+## Evidence Ledger
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mrerov.github.io-blue?style=for-the-badge&logo=github)](https://mrerov.github.io/)
-[![CV](https://img.shields.io/badge/CV_(EN)-Download-2F80ED?style=for-the-badge&logo=html5&logoColor=white)](https://mrerov.github.io/cv/cv-en.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eurick_Ospino-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/eurick-ospino-18a75a134/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:eurickramiro.ospinovelasquez@gmail.com)
+| Case | Evidence | CI | Release |
+|------|----------|----|---------|
+| [contafis-odoo](https://github.com/MrErov/contafis-odoo) <br> <sub>Odoo 19 · Python · PostgreSQL</sub> | **474 tests + 9 E2E** | ![Passing](https://img.shields.io/badge/CI-Passing-22543f?style=flat&logo=githubactions) | v1.4.0 · Proprietary |
+| [contafis-assistant](https://github.com/MrErov/contafis-assistant) <br> <sub>LangChain · LangGraph · ChromaDB</sub> | **957 passed · 13 skipped** | ![Passing](https://img.shields.io/badge/CI-Passing-22543f?style=flat&logo=githubactions) | Public demo · NDA code |
+| [poseidon-agent](https://github.com/MrErov/poseidon-agent) <br> <sub>Python · Textual TUI · LiteLLM</sub> | **1,181 tests · 72 files** | ![Passing](https://img.shields.io/badge/CI-Passing-22543f?style=flat&logo=githubactions) | v4.8.0 Alpha · MIT |
+| [keel-nav](https://github.com/MrErov/keel-nav) <br> <sub>Markdown · SDD + TDD + ODD</sub> | **6 meta-skills · 5 phases** | — | MIT |
 
----
-
-### Tech Stack
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Odoo](https://img.shields.io/badge/-Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![LangSmith](https://img.shields.io/badge/-LangSmith-1C3C3C?style=for-the-badge)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+> Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026.
 
 ---
 
-### GitHub Stats
+## Scope of Work
 
-<p align="center">
-  <img alt="Contribution Stats" src="https://github-contribution-stats.vercel.app/api?username=MrErov&theme=tokyonight" />
-</p>
-<p align="center">
-  <img alt="Contribution Streak" width="430" src="https://streak-stats.demolab.com?user=MrErov&theme=tokyonight&hide_border=true" />
-  <img alt="GitHub Stats" width="410" src="https://github-readme-stats.vercel.app/api?username=MrErov&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-</p>
-<p align="center">
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=MrErov&theme=tokyonight&langs_count=8&layout=compact" />
-</p>
+**Backend Development** — REST APIs with FastAPI, Python and PostgreSQL. Clean architecture, TDD and containerised deploys.  
+`FastAPI · PostgreSQL · Docker · pytest`
 
----
+**Odoo Development** — Custom modules, fiscal compliance and ERP integrations; the ContaFis module runs 474 tests plus 9 E2E in CI.  
+`Odoo 17/19 · Python · PostgreSQL · Docker`
 
-### Featured Projects
+**AI Engineering** — RAG pipelines, LangChain and LangGraph agents, and LLM-backed tools with vector search over domain documents.  
+`LangChain · LangGraph · ChromaDB · LangSmith`
 
-| Project | Description |
-|:-:|:-|
-| [**contafis-odoo**](https://github.com/MrErov/contafis-odoo) | ![Odoo 19.0](https://img.shields.io/badge/Odoo_19.0-714B67?style=flat-square&logo=odoo&logoColor=white) Fiscal compliance module for Venezuela — SENIAT calendar, multi-company, integrated email/WhatsApp alert bot. **337 automated tests**, Docker-deployed. |
-| [**contafis-assistant**](https://github.com/MrErov/contafis-assistant) | ![AI / RAG](https://img.shields.io/badge/AI-RAG-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) Intelligent fiscal assistant — natural-language queries over obligations, deadlines, and regulations via LangGraph + vector RAG. **680 automated tests**. |
-| [**keel-nav**](https://github.com/MrErov/keel-nav) | ![Methodology](https://img.shields.io/badge/Methodology-SDD_TDD_ODD-714B67?style=flat-square&logo=markdown&logoColor=white) Harness-agnostic methodology for disciplined human-navigated AI engineering — pure-Markdown meta-skills, blind audits, and token budgets. **Battle-tested** on a real Odoo + LangGraph codebase. MIT. |
-| [**poseidon-agent**](https://github.com/MrErov/poseidon-agent) | ![AI Agent](https://img.shields.io/badge/AI_Agent-Local--first-1C3C3C?style=flat-square&logo=nvidia&logoColor=white) Guided autonomous runtime for Keel Nav — local-first agent with 3-layer cognitive memory, deterministic gatekeeper, and a Textual TUI. **213 passing tests**, MIT, v4.1.2. |
+**DevOps & Cloud** — Docker packaging, CI/CD pipelines, webhooks and Linux administration for small teams that ship often.  
+`GitHub Actions · Docker · AWS · Linux`
 
 ---
 
-<i>Open to remote opportunities — Backend / AI / DevOps engineering.</i>
+## Working Stack
 
-</div>
+| Core | AI & Agents | Delivery | Frontend |
+|------|-------------|----------|----------|
+| Python · FastAPI · Odoo 17/19 · PostgreSQL · REST APIs · Pydantic | LangChain · LangGraph · LangSmith · ChromaDB · RAG · OpenAI · NVIDIA NIM | Docker · GitHub Actions · Linux · Webhooks · n8n · AWS | TypeScript · JavaScript · React · Next.js |
+
+---
+
+## Currently
+
+- 🔭 Open to remote **Backend**, **AI** and **DevOps** roles or freelance engagements
+- 📫 eurickramiro.ospinovelasquez@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/eurick-ospino-18a75a134/)
+- 🐙 [GitHub](https://github.com/MrErov)
+- 📄 [CV EN (PDF)](https://mrerov.github.io/cv/cv-en.pdf) · [CV ES (PDF)](https://mrerov.github.io/cv/cv-es.pdf)
+- 🌐 Portfolio: https://mrerov.github.io/
+
+---
+
+<sub>Static HTML, CSS and JS — no framework, no build step. Designed as an audit dossier: warm paper, ink, signal red, editorial serif and typewriter evidence.</sub>
