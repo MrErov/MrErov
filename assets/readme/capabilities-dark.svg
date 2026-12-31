@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="332" viewBox="0 0 1200 332"
+     role="img" aria-labelledby="cap-title cap-desc">
+  <title id="cap-title">Scope of Work and Working Stack Matrix</title>
+  <desc id="cap-desc">Four engineering disciplines: Backend APIs with Python, FastAPI, PostgreSQL and pytest; Odoo Fiscal modules for Odoo 17 and 19; AI Systems with LangChain, LangGraph, ChromaDB and LangSmith; and DevOps and Web delivery with Docker, AWS, Linux, GitHub Actions and Next.js.</desc>
+
+  <rect x="1" y="1" width="1198" height="330" rx="6" fill="#171512" stroke="#363128" stroke-width="1.5"/>
+
+  <!-- Header bar -->
+  <text x="48" y="42" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#9c917c" letter-spacing="1.6">SCOPE OF WORK &amp; WORKING STACK</text>
+  <text x="1152" y="42" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#9c917c" letter-spacing="1.4">4 CORE TRACKS</text>
+  <line x1="48" y1="60" x2="1152" y2="60" stroke="#e6dcc8" stroke-width="2"/>
+
+  <g id="pillar-1">
+    <text x="48" y="106" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#d95338" letter-spacing="1.2">01 · BACKEND</text>
+    <text x="48" y="144" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f2ebdc">Backend APIs</text>
+    <text x="48" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">REST services, clean</text>
+    <text x="48" y="208" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">architecture &amp; TDD.</text>
+    <line x1="48" y1="230" x2="304" y2="230" stroke="#342f26" stroke-width="1"/>
+    <text x="48" y="258" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f2ebdc">Python · FastAPI</text>
+    <text x="48" y="284" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" fill="#9c917c">PostgreSQL · pytest</text>
+  </g>
+
+  <g id="pillar-2">
+    <line x1="324" y1="84" x2="324" y2="294" stroke="#363128" stroke-width="1"/>
+    <text x="340" y="106" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#d95338" letter-spacing="1.2">02 · ODOO ERP</text>
+    <text x="340" y="144" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f2ebdc">Odoo Fiscal</text>
+    <text x="340" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">SENIAT compliance,</text>
+    <text x="340" y="208" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">ISLR/IVA &amp; alerts.</text>
+    <line x1="340" y1="230" x2="580" y2="230" stroke="#342f26" stroke-width="1"/>
+    <text x="340" y="258" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f2ebdc">Odoo 17/19 · ORM</text>
+    <text x="340" y="284" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" fill="#9c917c">474 tests + 9 E2E</text>
+  </g>
+
+  <g id="pillar-3">
+    <line x1="600" y1="84" x2="600" y2="294" stroke="#363128" stroke-width="1"/>
+    <text x="616" y="106" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#d95338" letter-spacing="1.2">03 · AI &amp; RAG</text>
+    <text x="616" y="144" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f2ebdc">AI Systems</text>
+    <text x="616" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">RAG pipelines &amp;</text>
+    <text x="616" y="208" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">LangGraph agents.</text>
+    <line x1="616" y1="230" x2="856" y2="230" stroke="#342f26" stroke-width="1"/>
+    <text x="616" y="258" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f2ebdc">LangChain · LangGraph</text>
+    <text x="616" y="284" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" fill="#9c917c">ChromaDB · LangSmith</text>
+  </g>
+
+  <g id="pillar-4">
+    <line x1="876" y1="84" x2="876" y2="294" stroke="#363128" stroke-width="1"/>
+    <text x="892" y="106" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#d95338" letter-spacing="1.2">04 · DELIVERY</text>
+    <text x="892" y="144" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#f2ebdc">DevOps &amp; Web</text>
+    <text x="892" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">Container deploys,</text>
+    <text x="892" y="208" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#cfc4ae">CI/CD &amp; TypeScript.</text>
+    <line x1="892" y1="230" x2="1132" y2="230" stroke="#342f26" stroke-width="1"/>
+    <text x="892" y="258" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f2ebdc">Docker · AWS · Linux</text>
+    <text x="892" y="284" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" fill="#9c917c">GH Actions · Next.js</text>
+  </g>
+
+  <line x1="48" y1="308" x2="1152" y2="308" stroke="#e6dcc8" stroke-width="1.5"/>
+</svg>
