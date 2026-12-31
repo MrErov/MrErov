@@ -72,14 +72,41 @@
 
 ## Evidence Ledger
 
-| Case | Scope | Evidence | CI & Release |
-|------|-------|----------|--------------|
-| [**contafis-odoo**](https://github.com/MrErov/contafis-odoo)<br><sub>Odoo 19 · Python · PostgreSQL</sub> | Venezuelan fiscal compliance: SENIAT calendar, ISLR/IVA, multi-company & alerts | **474 tests + 9 E2E** | ![CI Passing](https://img.shields.io/badge/CI-PASS-22543f?style=flat)<br><sub>v1.4.0 · Proprietary</sub> |
-| [**contafis-assistant**](https://github.com/MrErov/contafis-assistant)<br><sub>LangChain · LangGraph · ChromaDB</sub> | Natural-language RAG assistant over tax obligations, deadlines & regulations | **957 passed · 13 skipped** | ![CI Passing](https://img.shields.io/badge/CI-PASS-22543f?style=flat)<br><sub>Public demo · NDA code</sub> |
-| [**poseidon-agent**](https://github.com/MrErov/poseidon-agent)<br><sub>Python · Textual TUI · LiteLLM</sub> | Local-first phase-governance CLI with cognitive memory & deterministic gatekeeper | **1,181 tests · 72 files** | ![CI Passing](https://img.shields.io/badge/CI-PASS-22543f?style=flat)<br><sub>v4.8.0 Alpha · MIT</sub> |
-| [**keel-nav**](https://github.com/MrErov/keel-nav)<br><sub>Markdown · SDD + TDD + ODD</sub> | Harness-agnostic AI engineering protocol with blind audits & token budgets | **6 meta-skills · 5 phases** | <sub>MIT · Protocol</sub> |
+<p align="center">
+  <a href="https://github.com/MrErov/contafis-odoo">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/case-contafis-odoo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/readme/case-contafis-odoo-light.svg">
+      <img src="./assets/readme/case-contafis-odoo-light.svg" width="49%" alt="contafis-odoo: Odoo 19 fiscal compliance module for Venezuela, 474 tests + 9 E2E, CI passing, v1.4.0">
+    </picture>
+  </a>
+  <a href="https://github.com/MrErov/contafis-assistant">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/case-contafis-assistant-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/readme/case-contafis-assistant-light.svg">
+      <img src="./assets/readme/case-contafis-assistant-light.svg" width="49%" alt="contafis-assistant: LangChain + LangGraph RAG fiscal assistant, 957 passed tests, CI passing, public demo">
+    </picture>
+  </a>
+</p>
 
-> Figures and statuses copied from each repository's README, CI runs and latest release. Checked 30 Dec 2026.
+<p align="center">
+  <a href="https://github.com/MrErov/poseidon-agent">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/case-poseidon-agent-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/readme/case-poseidon-agent-light.svg">
+      <img src="./assets/readme/case-poseidon-agent-light.svg" width="49%" alt="poseidon-agent: local-first phase-governance CLI with Textual TUI, 1,181 tests across 72 files, CI passing, v4.8.0 Alpha MIT">
+    </picture>
+  </a>
+  <a href="https://github.com/MrErov/keel-nav">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/case-keel-nav-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/readme/case-keel-nav-light.svg">
+      <img src="./assets/readme/case-keel-nav-light.svg" width="49%" alt="keel-nav: harness-agnostic AI engineering protocol (SDD + TDD + ODD), 6 meta-skills and 5 phases, MIT">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>Figures and statuses verified from each repository's README, CI runs and latest release (30 Dec 2026). Click any case file to open the repository.</sub></p>
 
 ## Scope & Working Stack
 
@@ -87,14 +114,10 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/capabilities-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/readme/capabilities-light.svg">
-    <img src="./assets/readme/capabilities-light.svg" width="100%" alt="Scope of Work and Working Stack: Backend APIs, Odoo Fiscal, AI Systems, and DevOps & Web delivery.">
+    <img src="./assets/readme/capabilities-light.svg" width="100%" alt="Scope of Work and Working Stack: Backend APIs (Python, FastAPI, PostgreSQL, pytest), Odoo Fiscal (Odoo 17/19, ORM, 474 tests + 9 E2E), AI Systems (LangChain, LangGraph, ChromaDB, LangSmith), and DevOps & Web (Docker, AWS, Linux, GitHub Actions, Next.js).">
   </picture>
 </p>
 
-- **Core:** `Python` · `FastAPI` · `Odoo 17/19` · `PostgreSQL` · `REST APIs` · `Pydantic` · `pytest`
-- **AI & Agents:** `LangChain` · `LangGraph` · `LangSmith` · `ChromaDB` · `RAG` · `OpenAI` · `NVIDIA NIM`
-- **Delivery & Frontend:** `Docker` · `GitHub Actions` · `Linux` · `AWS` · `Webhooks` · `n8n` · `TypeScript` · `React` · `Next.js`
-
 ---
 
-<sub>Open to remote **Backend**, **AI** and **DevOps** roles or freelance engagements · [eurickramiro.ospinovelasquez@gmail.com](mailto:eurickramiro.ospinovelasquez@gmail.com) · [Portfolio](https://mrerov.github.io/) · [LinkedIn](https://www.linkedin.com/in/eurick-ospino-18a75a134/) · Full case studies at [mrerov.github.io](https://mrerov.github.io/)</sub>
+<p align="center"><sub>Open to remote <strong>Backend</strong>, <strong>AI</strong> and <strong>DevOps</strong> roles or freelance engagements · <a href="mailto:eurickramiro.ospinovelasquez@gmail.com">eurickramiro.ospinovelasquez@gmail.com</a> · <a href="https://mrerov.github.io/">mrerov.github.io</a> · <a href="https://www.linkedin.com/in/eurick-ospino-18a75a134/">LinkedIn</a></sub></p>

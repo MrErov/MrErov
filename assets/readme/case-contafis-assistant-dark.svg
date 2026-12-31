@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="580" height="236" viewBox="0 0 580 236"
+     role="img" aria-labelledby="c-title-contafis-assistant c-desc-contafis-assistant">
+  <title id="c-title-contafis-assistant">contafis-assistant — 957 passed · 13 skipped</title>
+  <desc id="c-desc-contafis-assistant">Natural-language RAG assistant over Venezuelan tax obligations, deadlines and regulations. Stack: LangChain · LangGraph · ChromaDB. Release: Public demo · NDA.</desc>
+
+  <rect x="1" y="1" width="578" height="234" rx="6" fill="#171512" stroke="#363128" stroke-width="1.5"/>
+  <rect x="1" y="1" width="578" height="4" rx="2" fill="#d95338"/>
+
+  <!-- Header row -->
+  <text x="26" y="38" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#d95338" letter-spacing="1.2">FILE 02 · AI / RAG</text>
+  <rect x="458" y="19" width="96" height="26" rx="3" fill="#192d22"/>
+  <text x="506.0" y="37" text-anchor="middle" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#52c480" letter-spacing="0.9">CI PASS</text>
+
+  <!-- Title + external arrow -->
+  <text x="26" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#f2ebdc" letter-spacing="-0.5">contafis-assistant</text>
+  <path d="M542 69 L552 59 M545 59 H552 V66" fill="none" stroke="#9c917c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Description -->
+  <text x="26" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#cfc4ae">Natural-language RAG assistant over Venezuelan</text>
+  <text x="26" y="138" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#cfc4ae">tax obligations, deadlines and regulations.</text>
+
+  <!-- Evidence footer -->
+  <line x1="26" y1="160" x2="554" y2="160" stroke="#342f26" stroke-width="1"/>
+  <text x="26" y="189" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f2ebdc">957 passed · 13 skipped</text>
+  <text x="554" y="189" text-anchor="end" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#9c917c">Public demo · NDA</text>
+  <text x="26" y="214" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" fill="#9c917c">LangChain · LangGraph · ChromaDB</text>
+</svg>
