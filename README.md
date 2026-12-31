@@ -56,9 +56,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MrErov&background=171512&border=363128&stroke=363128&ring=d95338&fire=d95338&currStreakNum=f2ebdc&sideNums=f2ebdc&currStreakLabel=52c480&sideLabels=cfc4ae&dates=9c917c&border_radius=6&disable_animations=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=MrErov&background=f2ebdc&border=c7bba2&stroke=c7bba2&ring=a8321e&fire=a8321e&currStreakNum=1c1b18&sideNums=1c1b18&currStreakLabel=22543f&sideLabels=4a4337&dates=655c4b&border_radius=6&disable_animations=true">
-    <img src="https://streak-stats.demolab.com?user=MrErov&background=f2ebdc&border=c7bba2&stroke=c7bba2&ring=a8321e&fire=a8321e&currStreakNum=1c1b18&sideNums=1c1b18&currStreakLabel=22543f&sideLabels=4a4337&dates=655c4b&border_radius=6&disable_animations=true" alt="Live GitHub contribution streak for MrErov">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/heatmap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/heatmap-light.svg">
+    <img src="./assets/readme/heatmap-light.svg" width="100%" alt="Live 26-week GitHub contribution heatmap and streak ledger for MrErov">
   </picture>
 </p>
 
