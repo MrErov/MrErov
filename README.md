@@ -44,6 +44,32 @@
   </a>
 </p>
 
+## Live GitHub Signal
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/signal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/signal-light.svg">
+    <img src="./assets/readme/signal-light.svg" width="100%" alt="Proof at a glance: 2,621+ verified tests, 979 GitHub contributions across 93 active days, 3/3 CI pipelines passing, 10 public repositories, and 92% Python public code distribution.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MrErov&background=171512&border=363128&stroke=363128&ring=d95338&fire=d95338&currStreakNum=f2ebdc&sideNums=f2ebdc&currStreakLabel=52c480&sideLabels=cfc4ae&dates=9c917c&border_radius=6&disable_animations=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=MrErov&background=f2ebdc&border=c7bba2&stroke=c7bba2&ring=a8321e&fire=a8321e&currStreakNum=1c1b18&sideNums=1c1b18&currStreakLabel=22543f&sideLabels=4a4337&dates=655c4b&border_radius=6&disable_animations=true">
+    <img src="https://streak-stats.demolab.com?user=MrErov&background=f2ebdc&border=c7bba2&stroke=c7bba2&ring=a8321e&fire=a8321e&currStreakNum=1c1b18&sideNums=1c1b18&currStreakLabel=22543f&sideLabels=4a4337&dates=655c4b&border_radius=6&disable_animations=true" alt="Live GitHub contribution streak for MrErov">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=171512&color=cfc4ae&line=d95338&point=f2ebdc&area=true&area_color=d95338&hide_border=false&border_color=363128&radius=6&custom_title=Contribution%20Activity">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=f2ebdc&color=4a4337&line=a8321e&point=1c1b18&area=true&area_color=a8321e&hide_border=false&border_color=c7bba2&radius=6&custom_title=Contribution%20Activity">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=f2ebdc&color=4a4337&line=a8321e&point=1c1b18&area=true&area_color=a8321e&hide_border=false&border_color=c7bba2&radius=6&custom_title=Contribution%20Activity" width="100%" alt="Live 31-day GitHub contribution activity graph for MrErov">
+  </picture>
+</p>
+
 ## Evidence Ledger
 
 | Case | Scope | Evidence | CI & Release |
