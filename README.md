@@ -44,32 +44,6 @@
   </a>
 </p>
 
-## Live GitHub Signal
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/signal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/signal-light.svg">
-    <img src="./assets/readme/signal-light.svg" width="100%" alt="Proof at a glance: 2,621+ verified tests, 979 GitHub contributions across 93 active days, 3/3 CI pipelines passing, 10 public repositories, and 92% Python public code distribution.">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/heatmap-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/heatmap-light.svg">
-    <img src="./assets/readme/heatmap-light.svg" width="100%" alt="Live 26-week GitHub contribution heatmap and streak ledger for MrErov">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=171512&color=cfc4ae&line=d95338&point=f2ebdc&area=true&area_color=d95338&hide_border=false&border_color=363128&radius=6&custom_title=Contribution%20Activity">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=f2ebdc&color=4a4337&line=a8321e&point=1c1b18&area=true&area_color=a8321e&hide_border=false&border_color=c7bba2&radius=6&custom_title=Contribution%20Activity">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrErov&bg_color=f2ebdc&color=4a4337&line=a8321e&point=1c1b18&area=true&area_color=a8321e&hide_border=false&border_color=c7bba2&radius=6&custom_title=Contribution%20Activity" width="100%" alt="Live 31-day GitHub contribution activity graph for MrErov">
-  </picture>
-</p>
-
 ## Evidence Ledger
 
 <p align="center">
@@ -84,7 +58,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/case-contafis-assistant-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/readme/case-contafis-assistant-light.svg">
-      <img src="./assets/readme/case-contafis-assistant-light.svg" width="49%" alt="contafis-assistant: LangChain + LangGraph RAG fiscal assistant, 957 passed tests, CI passing, public demo">
+      <img src="./assets/readme/case-contafis-assistant-light.svg" width="49%" alt="contafis-assistant: LangChain + LangGraph RAG fiscal assistant, 957 passed tests, CI passing, reference repo">
     </picture>
   </a>
 </p>
@@ -107,6 +81,24 @@
 </p>
 
 <p align="center"><sub>Figures and statuses verified from each repository's README, CI runs and latest release (30 Dec 2026). Click any case file to open the repository.</sub></p>
+
+## Live GitHub Signal
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/signal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/signal-light.svg">
+    <img src="./assets/readme/signal-light.svg" width="100%" alt="Proof at a glance: 2,621+ verified tests, 979 GitHub contributions across 93 active days, 3/3 CI pipelines passing, 10 public repositories, and 92% Python public code distribution.">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/heatmap-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/heatmap-light.svg">
+    <img src="./assets/readme/heatmap-light.svg" width="100%" alt="Live 26-week GitHub contribution heatmap and streak ledger for MrErov">
+  </picture>
+</p>
 
 ## Scope & Working Stack
 
